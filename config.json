@@ -1,0 +1,400 @@
+{
+ "pts": 10,
+ "att": 3,
+ "n": 10,
+ "t": 10,
+ "tts": true,
+ "v": 2,
+ "banks": {
+  "1": [
+   {
+    "w": "modyul",
+    "x": "kompyuter",
+    "y": "computor",
+    "e": "💻",
+    "h": "mod-yul",
+    "a": "audio/modyul.mp3",
+    "img": ""
+   },
+   {
+    "w": "plastik",
+    "x": "internit",
+    "y": "enternet",
+    "e": "🌐",
+    "h": "plas-tik",
+    "a": "audio/plastik.mp3",
+    "img": ""
+   },
+   {
+    "w": "skwater",
+    "x": "keybord",
+    "y": "kyboard",
+    "e": "⌨️",
+    "h": "skwa-ter",
+    "a": "audio/skwater.mp3",
+    "img": ""
+   },
+   {
+    "w": "tesis",
+    "x": "projecter",
+    "y": "proyektor",
+    "e": "📽️",
+    "h": "te-sis",
+    "a": "audio/tesis.mp3",
+    "img": ""
+   },
+   {
+    "w": "kapsiyon",
+    "x": "mikrophone",
+    "y": "micrphone",
+    "e": "🎤",
+    "h": "kap-si-yon",
+    "a": "audio/kapsiyon.mp3",
+    "img": ""
+   },
+   {
+    "w": "semestre",
+    "x": "televison",
+    "y": "telivision",
+    "e": "📺",
+    "h": "se-mes-tre",
+    "a": "audio/semestre.mp3",
+    "img": ""
+   },
+   {
+    "w": "radyo",
+    "x": "kamera",
+    "y": "camara",
+    "e": "📷",
+    "h": "rad-yo",
+    "a": "audio/radyo.mp3",
+    "img": ""
+   },
+   {
+    "w": "keyk",
+    "x": "softwere",
+    "y": "sofware",
+    "e": "💾",
+    "h": "keyk",
+    "a": "audio/keyk.mp3",
+    "img": ""
+   },
+   {
+    "w": "milyon",
+    "x": "pasword",
+    "y": "passwurd",
+    "e": "🔑",
+    "h": "mil-yon",
+    "a": "audio/milyon.mp3",
+    "img": ""
+   },
+   {
+    "w": "sintaks",
+    "x": "downlod",
+    "y": "dounload",
+    "e": "⬇️",
+    "h": "sin-taks",
+    "a": "audio/sintaks.mp3",
+    "img": ""
+   }
+  ],
+  "2": [
+   {
+    "w": "mikropono",
+    "x": "mikropuno",
+    "y": "mikruponu",
+    "e": "🎤",
+    "h": "Ang hulihan ay -pono, hindi -puno.",
+    "a": "audio/mikropono.mp3",
+    "img": "images/mikropono.jpg",
+    "z": "mekropono"
+   },
+   {
+    "w": "taksi",
+    "x": "taxy",
+    "y": "takse",
+    "e": "🚕",
+    "h": "Ang 'x' ay 'ks' at nagtatapos sa -si.",
+    "a": "audio/taksi.mp3",
+    "img": "images/taksi.jpg",
+    "z": "taksy"
+   },
+   {
+    "w": "kompyuter",
+    "x": "kompyutir",
+    "y": "kumpyutir",
+    "e": "💻",
+    "h": "Nagtatapos sa -ter, at 'kom' ang simula.",
+    "a": "audio/kompyuter.mp3",
+    "img": "images/kompyuter.jpg",
+    "z": "kumpyuter"
+   },
+   {
+    "w": "kendi",
+    "x": "kendy",
+    "y": "kinde",
+    "e": "🍬",
+    "h": "Nagtatapos sa -di: ken-di.",
+    "a": "audio/kendi.mp3",
+    "img": "images/kendi.jpg",
+    "z": "kindi"
+   },
+   {
+    "w": "telebisyon",
+    "x": "televisyon",
+    "y": "telebisyun",
+    "e": "📺",
+    "h": "Ang 'v' ay 'b' at ang 'sion' ay 'syon'.",
+    "a": "audio/telebisyon.mp3",
+    "img": "images/telebisyon.jpg",
+    "z": "telibesyon"
+   },
+   {
+    "w": "biskwit",
+    "x": "biskwet",
+    "y": "beskwit",
+    "e": "🍪",
+    "h": "Ang 'cu' ay 'kw': bis-kwit.",
+    "a": "audio/biskwit.mp3",
+    "img": "images/biskwit.jpg",
+    "z": "biskuit"
+   },
+   {
+    "w": "gadyet",
+    "x": "gadjet",
+    "y": "gadyit",
+    "e": "⌚",
+    "h": "Ang 'dg' ay 'dy': gad-yet.",
+    "a": "audio/gadyet.mp3",
+    "img": "images/gadyet.jpg",
+    "z": "gadgit"
+   },
+   {
+    "w": "trapiko",
+    "x": "trapeko",
+    "y": "trafiko",
+    "e": "🚦",
+    "h": "Ang 'f' ay 'p': tra-pi-ko.",
+    "a": "audio/trapiko.mp3",
+    "img": "images/trapiko.jpg",
+    "z": "trapiku"
+   },
+   {
+    "w": "selpon",
+    "x": "selpun",
+    "y": "celpon",
+    "e": "📱",
+    "h": "Ang 'c' ay 's': sel-pon.",
+    "a": "audio/selpon.mp3",
+    "img": "images/selpon.jpg",
+    "z": "silpon"
+   },
+   {
+    "w": "radyo",
+    "x": "radyu",
+    "y": "radiu",
+    "e": "📻",
+    "h": "Ang 'di' ay isinulat na 'dy': rad-yo.",
+    "a": "audio/radyo.mp3",
+    "img": "images/radyo.jpg",
+    "z": "radio"
+   }
+  ],
+  "3": [
+   {
+    "w": "kapsiyon",
+    "x": "kaption",
+    "y": "kapsiyun",
+    "e": "🏫",
+    "h": "Ang 'tion' ay 'siyon': kap-si-yon.",
+    "a": "audio/kapsiyon.mp3",
+    "img": "",
+    "z": "kapsion"
+   },
+   {
+    "w": "modyul",
+    "x": "modyule",
+    "y": "mudyol",
+    "e": "📓",
+    "h": "Nagtatapos sa -yul: mod-yul.",
+    "a": "audio/modyul.mp3",
+    "img": "",
+    "z": "mudyule"
+   },
+   {
+    "w": "sintaks",
+    "x": "syntaks",
+    "y": "sintak",
+    "e": "📝",
+    "h": "Ang 'x' ay 'ks': sin-taks.",
+    "a": "audio/sintaks.mp3",
+    "img": "",
+    "z": "sintax"
+   },
+   {
+    "w": "radyo",
+    "x": "radyu",
+    "y": "radiu",
+    "e": "🗓️",
+    "h": "Ang 'di' ay 'dy': rad-yo.",
+    "a": "audio/radyo.mp3",
+    "img": "",
+    "z": "radio"
+   },
+   {
+    "w": "plastik",
+    "x": "plastek",
+    "y": "plastick",
+    "e": "📚",
+    "h": "Ang 'c' ay 'k': plas-tik.",
+    "a": "audio/plastik.mp3",
+    "img": "",
+    "z": "plastic"
+   },
+   {
+    "w": "milyon",
+    "x": "melyon",
+    "y": "milyun",
+    "e": "📅",
+    "h": "Ang 'lli' ay 'ly': mil-yon.",
+    "a": "audio/milyon.mp3",
+    "img": "",
+    "z": "melyun"
+   },
+   {
+    "w": "tesis",
+    "x": "teysis",
+    "y": "tisis",
+    "e": "📖",
+    "h": "Isang 's' sa gitna: te-sis.",
+    "a": "audio/tesis.mp3",
+    "img": "",
+    "z": "tises"
+   },
+   {
+    "w": "semestre",
+    "x": "simestre",
+    "y": "semestri",
+    "e": "🎓",
+    "h": "Nagtatapos sa -stre: se-mes-tre.",
+    "a": "audio/semestre.mp3",
+    "img": "",
+    "z": "simistri"
+   },
+   {
+    "w": "iskwater",
+    "x": "eskwater",
+    "y": "iskwatir",
+    "e": "🔤",
+    "h": "Ang 'sq' ay 'skw': is-kwa-ter.",
+    "a": "audio/iskwater.mp3",
+    "img": "",
+    "z": "eskwatir"
+   },
+   {
+    "w": "keyk",
+    "x": "kake",
+    "y": "keik",
+    "e": "📕",
+    "h": "Isinulat ayon sa tunog: keyk.",
+    "a": "audio/keyk.mp3",
+    "img": "",
+    "z": "kayk"
+   }
+  ],
+  "4": [
+   {
+    "w": "selpon",
+    "x": "mesage",
+    "y": "messege",
+    "e": "💬",
+    "h": "selpon",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "mikropono",
+    "x": "websayt",
+    "y": "wepsite",
+    "e": "🕸️",
+    "h": "mikropono",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "biskwit",
+    "x": "netwerk",
+    "y": "netwok",
+    "e": "📡",
+    "h": "biskwit",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "kompyuter",
+    "x": "onlayn",
+    "y": "onlin",
+    "e": "🟢",
+    "h": "kompyuter",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "radyo",
+    "x": "acount",
+    "y": "akkount",
+    "e": "👤",
+    "h": "radyo",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "gadyet",
+    "x": "usernam",
+    "y": "yusername",
+    "e": "🙍",
+    "h": "gadyet",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "taksi",
+    "x": "profil",
+    "y": "prophile",
+    "e": "🪪",
+    "h": "taksi",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "telebisyon",
+    "x": "hashtak",
+    "y": "hastag",
+    "e": "#️⃣",
+    "h": "telebisyon",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "kendi",
+    "x": "notifikation",
+    "y": "notificasion",
+    "e": "🔔",
+    "h": "kendi",
+    "a": "",
+    "img": ""
+   },
+   {
+    "w": "trapiko",
+    "x": "screenshoot",
+    "y": "skrinshot",
+    "e": "📸",
+    "h": "trapiko",
+    "a": "",
+    "img": ""
+   }
+  ]
+ },
+ "panuto": {},
+ "titles": {}
+}
