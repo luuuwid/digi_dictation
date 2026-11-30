@@ -102,7 +102,7 @@ function nav(){const it=[["home","🏠","Home"],["about","📚","Alamin"],["hub"
 return `<header class="top"><b class="brand">🎧 Digi-Dictation</b>${acct?`<span class="hi">Kumusta, ${esc(acct.name)}! 👋</span>`:""}</header><nav class="tabs2" aria-label="Nabigasyon">${it.map(x=>`<button class="${c===x[0]?"on":""}" onclick="navTo('${x[0]}')"><span>${x[1]}</span>${x[2]}</button>`).join("")}${(admin||SA)?`<button class="${page==="admin"||page==="login"?"on":""}" onclick="adminGo()"><span>🛠</span>Admin</button>`:""}</nav>`}
 function render(){const f={home,about,hub,g1:()=>game(1),g2:()=>game(2),g3:()=>game(3),g4:()=>game(4),progress:progPage,board,admin:adminPage,login,result}[page];$("#app").innerHTML=(page==="home"?"":nav())+f()}
 function home(){return `<section class="hero"><div class="logos"><img src="${LOGO.pit}" alt="PIT"><img class="w" src="${LOGO.cte}" alt="CTE"><img src="${LOGO.lhs}" alt="LHS"></div>
-<h1>Digi-Dictation</h1><div class="sub">Isang Audio-Visual na mga Gawain sa pagbabaybay ng mga salitang hiram</div>
+<h1>Digi-Dictation</h1><div class="sub">Isang Audio-Visual na mga Gawain sa Pagbabaybay ng mga Salitang Hiram</div>
 <div class="wave">${Array.from({length:19},(_,i)=>`<i style="animation-delay:${(i%7)*.12}s"></i>`).join("")}</div>
 <div class="tag">Pakinggan, Pagmasdan, Baybayin!</div>
 <p>Maligayang pagdating sa Digi-Dictation! Handa ka na bang hasain ang iyong kakayahan sa wastong pagbabaybay ng mga salitang hiram sa Ingles?</p>
